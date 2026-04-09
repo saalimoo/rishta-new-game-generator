@@ -40,7 +40,7 @@ const PAD      = 20;
 const BTN_H    = 52;
 const BTN_R    = 10;
 const LH_BODY  = 20;
-let fontRegular;
+//let fontRegular;
 
 
 // ============================================================
@@ -366,7 +366,7 @@ function preload() {
 
 function setup() {
   createCanvas(windowWidth, windowHeight);
-  textFont(fontRegular);
+  textFont('Courier New');
 }
 
 function windowResized() {
