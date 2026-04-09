@@ -361,7 +361,7 @@ function preload() {
   if (IMAGE_MENU_BG)  imgMenuBg  = loadImage("header.png");
   if (IMAGE_INNER_BG) imgInnerBg = loadImage(IMAGE_INNER_BG);
   if (IMAGE_BTN)      imgBtn     = loadImage(IMAGE_BTN);
-  fontRegular = loadFont('assets/Regular.ttf');
+  //fontRegular = loadFont('assets/Regular.ttf');
 }
 
 function setup() {
