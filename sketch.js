@@ -142,29 +142,22 @@ Sana Alimohamed
 Divya Tak
 
 ## Playtesters
-Devan Wardrop-Saxton, Ashish Noble, Maitreyi Nandhaumar, Alissa Kushner,
-Fatma Alhashimi, Prisha Jain, Beca Arens, B Wu, Nujum Islam,
-Janae Sylvester Oliver, Audrey Oh, Chris Toh, Eshaan Deshmukh,
-Astro Lee, Liyan Ibrahim, Caroline Sekar, Sahal Ali, Ashna Mali,
-Ray Wang, Yafira Martinez, Alanna Okun, Sylvia Ramirez,
-Shloka Mohanty, Ian Cox, Ryan Webber, Olivia Lee, Cathy Doss,
-Ranjani Ramakrishnan, Helen Lin, Siddhi Mandora, Sofia Pace,
-Phil Caridi, Alan, Patrick Warren, Noah Pivnik, Nikolai Kozak,
-Jasmine Nackash, Anika Bajpai, Justin Johnson, Ryan Rotella,
-Akhil Jalan, Vaishnavi, Sanjana, Sakina Alimohamed,
-Anjum Alimohamed, Zoeb Alimohamed, Sakib Alimohamed,
-Ibrahim Alimohamed, David Rios, Ali Santana, Sharon de la Cruz,
-Christina Tran, Sharleen Smith, Ellen Nickels, Nasif Rincon,
-Noah D'Orazio, Callie Page, Dean Issacharoff,
-Tanika Williams, Adrian Mandeville
+Devan, Ashish, Maitreyi, Alissa, Fatma, Prisha, Beca, B, Nujum, 
+Janae, Audrey, Chris, Eshaan, Astro, Liyan, Caroline, Sahal, Ashna, 
+Ray, Yafira, Alanna, Sylvia, Shloka, Ian, Ryan, Olivia, Cathy, 
+Ranjani, Helen, Siddhi, Sofia, Phil, Alan, Patrick, Noah P, Nikolai, 
+Jasmine, Anika, Justin, Ryan, Akhil, Vaishnavi, Sanjana, Sakina, 
+Anjum, Zoeb, Sakib, Ibrahim, Rios, Ali , Sharon, Christina, 
+Sharleen, Ellen, Nasif, Dean, Noah D, Callie,  Adrian, Tanika, 
+Mashaal, Ridha, Malika, Fozia, Monazza, Javeria, Mari, C
+orrene, Saleha, Ambreen, Sobia
 
-## Inspiration
-Mafia, Werewolf, Marrying Mr. Darcy, Clue, Mastermind
-
-## Special Thanks
-Risa Puno, Rita Orlov, Peter Droste, Yannick Trapman-O'Brien,
-Jessica Creane, Erika Svanoe, Shing Yin Kor, Mashi Zaman,
-Christina Kaputsos, David Bassuk, Neeti
+## Speical Thanks
+Chris Toh, Omi Bahuguna, Risa Puno, Rita Orlov, Peter Droste, 
+Erika Svanoe, Shing Yin Kor, Neeti Sivakumar, Christina Kaputsos,
+Arooba, Nureen, Maitreyi, Diandra, Charu, Mariyah, Divya, Zinobia,
+Shammi, Naqia, Ruqaiya, Ikra, Vreeti, Alishah, Naaziah, Sai, Mansi,
+Smruti, Sidikha, Sanjana, Vaish, Ashna, Prachi, John, Prisha, Ashish, Sanat
 
 Copyright \u00A9 Sana, 2026`;
 
